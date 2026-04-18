@@ -1,0 +1,66 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #18101F;
+}
+
+.randomizebutton {
+    margin: 50px;
+}
+
+main {
+    width: 300px;
+    height: 500px;
+    border: 1px #f1c575 solid;
+    border-radius: 5px;
+}
+
+
+#randomizeButton {
+  appearance: none;
+  background-color: #26172d;
+  border: 2px solid #f1c575;
+  border-radius: 15px;
+  box-sizing: border-box;
+  color: rgb(213, 213, 213);
+  cursor: pointer;
+  display: inline-block;
+  font-family: Roobert,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+  font-size: 12px;
+  font-weight: 600;
+  line-height: normal;
+  margin: 0;
+  width: 120px;
+  outline: none;
+  padding: 8%;
+  text-align: center;
+  text-decoration: none;
+  transition: all 300ms cubic-bezier(.23, 1, 0.32, 1);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  will-change: transform;
+}
+
+#randomizeButton:disabled {
+  pointer-events: none;
+}
+
+#randomizeButton:hover {
+  color: #fff;
+  background-color: #1A1A1A;
+  box-shadow: rgba(0, 0, 0, 0.25) 0 8px 15px;
+  transform: translateY(-2px);
+}
+
+#randomizeButton:active {
+  box-shadow: none;
+  transform: translateY(0);
+}
